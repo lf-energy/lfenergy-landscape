@@ -16461,8 +16461,6 @@ landscape:
             description: Open source architecture and API specification for home solar panels, batteries, and controllers from different manufacturers to work together, so households can build and grow systems in modules.
             second_path:
               - SIG / Edge Interoperability and Flexibility SIG
-              - Behind-the-Meter / Operations
-              - Shared / Systems Governance
             project: sandbox
             repo_url: https://github.com/open-renewable-energy-systems/ores
             license: TBD / NA
@@ -16471,31 +16469,19 @@ landscape:
               accepted: '2024-03-12'
               annotations:
                 next_annual_review_date: '2027-04-21'
+                submitted_date: '2024-01-13'
                 chair: Chris Xie
                 project_org: https://github.com/open-renewable-energy-systems
-                submitted_date: '2024-01-13'
               annual_review_date: '2026-04-22'
               annual_review_url: https://github.com/lf-energy/tac/issues/107
-              artwork_url: https://artwork.lfenergy.org/projects/ores-open-renewal-energy-systems
-              dev_stats_url: https://insights.linuxfoundation.org/project/ores-open-renewal-energy-systems
-              documentation_url: https://github.com/open-renewable-energy-systems/ores/blob/Dev/Specification/ORES_Spec.md
-              lfx_slug: ores-open-renewal-energy-systems
-              mailing_list_url: https://lists.lfenergy.org/g/ORES
+              artwork_url: https://artwork.lfenergy.org/projects/open-renewable-energy-systems
+              dev_stats_url: https://insights.linuxfoundation.org/project/open-renewable-energy-systems
+              lfx_slug: open-renewable-energy-systems
               other_links:
                 - name: Calendar
-                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/ores-open-renewal-energy-systems
+                  url: https://zoom-lfx.platform.linuxfoundation.org/meetings/open-renewable-energy-systems
                 - name: iCal
                   url: https://webcal.prod.itx.linuxfoundation.org/lfx/lfn16C1T8IdKmEtdUv
-              slack_url: https://slack.lfenergy.org
-              summary_use_case: |
-                ORES (Open Renewable Energy Systems) is an LF Energy working group that specifies an open architecture for home renewable energy systems. Its specification splits a system into production modules, such as solar panels with microinverters, storage modules, and a central control unit, and outlines the APIs between them. Modules plug into standard household outlets and run alone or under the control unit. The group also builds reference prototypes and hosts GAIFARE, which explores AI agents for household and microgrid energy. It is built for device makers, developers, and DIY builders who want home solar and storage from more than one vendor.
-
-                Use cases:
-                - Build up a home system one module at a time, adding solar panels or batteries from different manufacturers as energy needs grow, without rewiring the electrical panel
-                - Charge home batteries from solar or off-peak power and discharge at peak times, coordinated by a central control unit
-                - Keep critical loads powered during grid outages by shedding others and running in island mode
-                - Check whether DER interface standards can limit and audit what an autonomous AI agent may do on a microgrid, before letting agents control batteries
-              youtube_url: https://www.youtube.com/playlist?list=PLKyFf1J9XkptZHTyanIHHxUOuo3GYQEfo
             additional_repos: []
           - item:
             name: Power Stability Wide Area Monitoring Protection (p-SWAMP)
